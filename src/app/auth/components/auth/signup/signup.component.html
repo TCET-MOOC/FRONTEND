@@ -1,0 +1,29 @@
+<div class="page-container">
+  <div class="signup-card">
+    <h2>Create an Account</h2>
+    <p class="subtitle">Join the MOOC platform today</p>
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" formControlName="fullName" placeholder="Your full name">
+        <span class="err" *ngIf="signupForm.get('fullName')?.touched && signupForm.get('fullName')?.errors?.['required']">Name is required</span>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" formControlName="email" placeholder="you@example.com">
+        <span class="err" *ngIf="signupForm.get('email')?.touched && signupForm.get('email')?.errors?.['required']">Email is required</span>
+        <span class="err" *ngIf="signupForm.get('email')?.touched && signupForm.get('email')?.errors?.['email']">Invalid email</span>
+      </div>
+      <div class="form-group">
+        <label>Department (optional)</label>
+        <select formControlName="departmentId">
+          <option value="">— Select Department —</option>
+          <option *ngFor="let d of departments" [value]="d.departmentId">{{ d.name }}</option>
+        </select>
+      </div>
+      <div class="error-msg" *ngIf="errorMsg">{{ errorMsg }}</div>
+      <button type="submit" class="submit-btn" [disabled]="signupForm.invalid">Sign Up</button>
+    </form>
+    <p class="login-link">Already have an account? <a routerLink="/auth/login">Login</a></p>
+  </div>
+</div>

@@ -1,0 +1,74 @@
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.8rem;
+}
+.page-header h2 { font-size: 1.6rem; font-weight: 700; color: #0f172a; }
+.btn-add {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.btn-add:hover { background: #2563eb; }
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.data-table thead { background: #0f172a; color: #fff; }
+.data-table th { padding: 1rem 1.2rem; text-align: left; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.data-table td { padding: 0.9rem 1.2rem; border-bottom: 1px solid #f1f5f9; font-size: 0.95rem; }
+.data-table tbody tr:last-child td { border-bottom: none; }
+.data-table tbody tr:hover { background: #f8fafc; }
+.btn-edit, .btn-delete {
+  border: none; padding: 0.35rem 0.8rem; border-radius: 6px;
+  font-size: 0.8rem; cursor: pointer; font-weight: 600; margin-right: 0.4rem;
+}
+.btn-edit { background: #dbeafe; color: #1d4ed8; }
+.btn-edit:hover { background: #bfdbfe; }
+.btn-delete { background: #fee2e2; color: #dc2626; }
+.btn-delete:hover { background: #fecaca; }
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+  display: flex; align-items: center; justify-content: center; z-index: 1000;
+}
+.modal {
+  background: #fff; border-radius: 16px; padding: 2rem;
+  width: 100%; max-width: 480px; box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+.modal h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 1.4rem; color: #0f172a; }
+.form-field { margin-bottom: 1rem; }
+.form-field label { display: block; font-size: 0.85rem; font-weight: 600; color: #475569; margin-bottom: 0.4rem; }
+.form-field input, .form-field select {
+  width: 100%; padding: 0.6rem 0.9rem; border: 1px solid #e2e8f0;
+  border-radius: 8px; font-size: 0.95rem; outline: none; transition: border 0.2s;
+}
+.form-field input:focus, .form-field select:focus { border-color: #3b82f6; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 0.8rem; margin-top: 1.4rem; }
+.btn-cancel {
+  background: #f1f5f9; color: #475569; border: none;
+  padding: 0.6rem 1.2rem; border-radius: 8px; cursor: pointer; font-weight: 600;
+}
+.btn-save {
+  background: #3b82f6; color: #fff; border: none;
+  padding: 0.6rem 1.4rem; border-radius: 8px; cursor: pointer; font-weight: 600;
+}
+.btn-save:hover { background: #2563eb; }
+.empty-state { text-align: center; padding: 3rem; color: #94a3b8; }
+.empty-state .empty-icon { font-size: 3rem; margin-bottom: 1rem; }
+.badge {
+  display: inline-block; padding: 0.2rem 0.7rem; border-radius: 20px;
+  font-size: 0.75rem; font-weight: 600;
+}
+

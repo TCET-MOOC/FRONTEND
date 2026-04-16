@@ -1,0 +1,31 @@
+<div class="dashboard-home">
+  <div class="welcome-banner">
+    <div>
+      <h1>Welcome to MOOC Admin</h1>
+      <p>Manage users, departments, roles, and tests from one place.</p>
+    </div>
+    <div class="welcome-icon">🎓</div>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card" style="--accent:#3b82f6">
+      <div class="stat-icon">👥</div>
+      <div class="stat-value">{{ stats.users }}</div>
+      <div class="stat-label">Total Users</div>
+    </div>
+    <div class="stat-card" style="--accent:#10b981">
+      <div class="stat-icon">🏢</div>
+      <div class="stat-value">{{ stats.departments }}</div>
+      <div class="stat-label">Departments</div>
+    </div>
+    <div class="stat-card" style="--accent:#f59e0b">
+      <div class="stat-icon">🎭</div>
+      <div class="stat-value">{{ stats.roles }}</div>
+      <div class="stat-label">Roles</div>
+    </div>
+    <div class="stat-card" style="--accent:#8b5cf6">
+      <div class="stat-icon">📝</div>
+      <div class="stat-value">{{ stats.tests }}</div>
+      <div class="stat-label">Tests</div>
+    </div>
+  </div>
+</div>

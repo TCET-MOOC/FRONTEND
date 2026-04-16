@@ -1,0 +1,18 @@
+<div class="page-header">
+  <h2>🎓 Enrollments</h2>
+</div>
+<div class="enroll-card">
+  <p>Enroll a user into a course by providing the User ID and Course ID.</p>
+  <form [formGroup]="form">
+    <div class="form-field">
+      <label>User ID</label>
+      <input type="number" formControlName="userId" placeholder="Enter user ID" min="1">
+    </div>
+    <div class="form-field">
+      <label>Course ID</label>
+      <input type="number" formControlName="courseId" placeholder="Enter course ID" min="1">
+    </div>
+    <button class="btn-enroll" (click)="enroll()" [disabled]="form.invalid">Enroll User</button>
+  </form>
+  <div class="success-msg" *ngIf="successMsg">{{ successMsg }}</div>
+</div>
